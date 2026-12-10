@@ -21,4 +21,4 @@ I previously led the AWS Student Builder Group at Nile University and have helpe
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/odosamamwen-enaruero-bb2606342/) [![Instagram](https://img.shields.io/badge/Instagram-B63370?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/odena.deva/) [![Portfolio](https://img.shields.io/badge/Portfolio-245846?style=for-the-badge)](https://byodena.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/odosamamwen-enaruero-bb2606342/) [![Instagram](https://img.shields.io/badge/Instagram-B63370?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/odena.dev/) [![Portfolio](https://img.shields.io/badge/Portfolio-245846?style=for-the-badge)](https://byodena.dev/)
